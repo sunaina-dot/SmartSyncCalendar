@@ -1,0 +1,10 @@
+flask
+flask-login
+flask-sqlalchemy
+flask-mail
+mysqlclient
+icalendar
+python-dateutil
+apscheduler
+gunicorn
+psycopg2-binary
